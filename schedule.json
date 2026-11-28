@@ -1569,5 +1569,18 @@
     "caption": "captions/2026-12-31-see-you-in-2027-reel.txt",
     "status": "queued",
     "note": "Ashwal: no approvals needed (2026-11-07); Narrator 2 voice; original music bed baked in, unique per reel (2026-11-08); GitHub poster posts at the slot"
+  },
+  {
+    "name": "Lucky reel (manual, YouTube only)",
+    "at": "2026-11-28T17:15:00Z",
+    "type": "reel",
+    "media": [
+      "media/2026-11-28-lucky-reel-manual.mp4"
+    ],
+    "cover": "media/2026-11-28-lucky-reel-manual-cover.jpg",
+    "caption": "captions/2026-11-28-lucky-reel-manual.txt",
+    "status": "manual",
+    "yt": "hold",
+    "note": "Ashwal uploads to Instagram himself. Not for the IG poster. YouTube posted once via youtube.yml test (public) from this branch."
   }
 ]
