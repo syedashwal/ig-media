@@ -991,8 +991,10 @@
       "media/2026-12-01-size-not-stop.jpg"
     ],
     "caption": "captions/2026-12-01-size-not-stop.txt",
-    "status": "queued",
-    "note": "Ashwal 2026-11-07: no approval needed through Dec 31; GitHub poster posts at the slot"
+    "status": "posted",
+    "note": "Ashwal 2026-11-07: no approval needed through Dec 31; GitHub poster posts at the slot",
+    "permalink": "https://www.instagram.com/p/DgZElJ7lTd7/",
+    "media_id": "18094358303245754"
   },
   {
     "name": "Size, not stop reel",
