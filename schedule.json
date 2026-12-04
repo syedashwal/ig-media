@@ -1116,8 +1116,10 @@
       "media/2026-12-04-journal-prompts-7.jpg"
     ],
     "caption": "captions/2026-12-04-journal-prompts.txt",
-    "status": "queued",
-    "note": "Ashwal 2026-11-07: no approval needed through Dec 31; GitHub poster posts at the slot"
+    "status": "posted",
+    "note": "Ashwal 2026-11-07: no approval needed through Dec 31; GitHub poster posts at the slot",
+    "permalink": "https://www.instagram.com/p/DgiFhJMoFaE/",
+    "media_id": "17945072241401308"
   },
   {
     "name": "drawdown math carousel",
