@@ -1187,7 +1187,8 @@
     "yt_id": "MAqGtwOqw88",
     "yt_url": "https://youtube.com/shorts/MAqGtwOqw88",
     "yt_at": "2026-12-08T12:30:53Z",
-    "yt_thumb_error": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The thumbnail can't be set for the specified video. The request might not be properly authorized.\",\n    \"errors\": [\n      {\n        \"message\":"
+    "yt_thumb_error": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The thumbnail can't be set for the specified video. The request might not be properly authorized.\",\n    \"errors\": [\n      {\n        \"message\":",
+    "yt_thumb": "set"
   },
   {
     "name": "top down carousel",
