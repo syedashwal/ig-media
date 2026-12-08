@@ -1182,7 +1182,12 @@
     "status": "posted",
     "note": "Ashwal: no approvals needed (2026-11-07); Narrator 2 voice; original music bed baked in, unique per reel (2026-11-08); GitHub poster posts at the slot",
     "permalink": "https://www.instagram.com/reel/DgsAf1Mvgv_/",
-    "media_id": "18205655536384923"
+    "media_id": "18205655536384923",
+    "yt": "posted",
+    "yt_id": "MAqGtwOqw88",
+    "yt_url": "https://youtube.com/shorts/MAqGtwOqw88",
+    "yt_at": "2026-12-08T12:30:53Z",
+    "yt_thumb_error": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The thumbnail can't be set for the specified video. The request might not be properly authorized.\",\n    \"errors\": [\n      {\n        \"message\":"
   },
   {
     "name": "top down carousel",
