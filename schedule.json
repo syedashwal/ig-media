@@ -2099,5 +2099,17 @@
     "caption": "captions/2027-01-08-five-numbers-reel.txt",
     "status": "queued",
     "note": "January plan (Dec 26 review); Narrator 2 voice; unique original music baked in; Follow end card + spoken CTA, no logo; GitHub poster posts at the slot"
+  },
+  {
+    "name": "OB + FVG reel (2027-01-11)",
+    "at": "2027-01-11T12:30:00Z",
+    "type": "reel",
+    "media": [
+      "media/2027-01-11-ob-fvg-overlap-reel.mp4"
+    ],
+    "cover": "media/2027-01-11-ob-fvg-overlap-reel-cover.jpg",
+    "caption": "captions/2027-01-11-ob-fvg-overlap-reel.txt",
+    "status": "queued",
+    "note": "January plan (Dec 26 review); Narrator 2 voice; unique original music baked in; Follow end card + spoken CTA, no logo; GitHub poster posts at the slot"
   }
 ]
