@@ -1740,5 +1740,292 @@
     "caption": "captions/2026-12-31-see-you-in-2027-reel.txt",
     "status": "queued",
     "note": "Ashwal: no approvals needed (2026-11-07); Narrator 2 voice; original music bed baked in, unique per reel (2026-11-08); GitHub poster posts at the slot"
+  },
+  {
+    "name": "new year 3 rules carousel (2027-01-01)",
+    "at": "2027-01-01T16:00:00Z",
+    "type": "carousel",
+    "media": [
+      "media/2027-01-01-new-year-3-rules-1.jpg",
+      "media/2027-01-01-new-year-3-rules-2.jpg",
+      "media/2027-01-01-new-year-3-rules-3.jpg",
+      "media/2027-01-01-new-year-3-rules-4.jpg",
+      "media/2027-01-01-new-year-3-rules-5.jpg"
+    ],
+    "caption": "captions/2027-01-01-new-year-3-rules.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "bos vs choch carousel (2027-01-04)",
+    "at": "2027-01-04T04:00:00Z",
+    "type": "carousel",
+    "media": [
+      "media/2027-01-04-bos-vs-choch-1.jpg",
+      "media/2027-01-04-bos-vs-choch-2.jpg",
+      "media/2027-01-04-bos-vs-choch-3.jpg",
+      "media/2027-01-04-bos-vs-choch-4.jpg",
+      "media/2027-01-04-bos-vs-choch-5.jpg"
+    ],
+    "caption": "captions/2027-01-04-bos-vs-choch.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "asia range image (2027-01-05)",
+    "at": "2027-01-05T04:00:00Z",
+    "type": "image",
+    "media": [
+      "media/2027-01-05-asia-range.jpg"
+    ],
+    "caption": "captions/2027-01-05-asia-range.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "fvg that matters carousel (2027-01-06)",
+    "at": "2027-01-06T04:00:00Z",
+    "type": "carousel",
+    "media": [
+      "media/2027-01-06-fvg-that-matters-1.jpg",
+      "media/2027-01-06-fvg-that-matters-2.jpg",
+      "media/2027-01-06-fvg-that-matters-3.jpg",
+      "media/2027-01-06-fvg-that-matters-4.jpg",
+      "media/2027-01-06-fvg-that-matters-5.jpg"
+    ],
+    "caption": "captions/2027-01-06-fvg-that-matters.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "two fears image (2027-01-07)",
+    "at": "2027-01-07T04:00:00Z",
+    "type": "image",
+    "media": [
+      "media/2027-01-07-two-fears.jpg"
+    ],
+    "caption": "captions/2027-01-07-two-fears.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "score the week carousel (2027-01-08)",
+    "at": "2027-01-08T16:00:00Z",
+    "type": "carousel",
+    "media": [
+      "media/2027-01-08-score-the-week-1.jpg",
+      "media/2027-01-08-score-the-week-2.jpg",
+      "media/2027-01-08-score-the-week-3.jpg",
+      "media/2027-01-08-score-the-week-4.jpg",
+      "media/2027-01-08-score-the-week-5.jpg",
+      "media/2027-01-08-score-the-week-6.jpg",
+      "media/2027-01-08-score-the-week-7.jpg"
+    ],
+    "caption": "captions/2027-01-08-score-the-week.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "ob plus fvg carousel (2027-01-11)",
+    "at": "2027-01-11T04:00:00Z",
+    "type": "carousel",
+    "media": [
+      "media/2027-01-11-ob-plus-fvg-1.jpg",
+      "media/2027-01-11-ob-plus-fvg-2.jpg",
+      "media/2027-01-11-ob-plus-fvg-3.jpg",
+      "media/2027-01-11-ob-plus-fvg-4.jpg",
+      "media/2027-01-11-ob-plus-fvg-5.jpg"
+    ],
+    "caption": "captions/2027-01-11-ob-plus-fvg.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "think in r image (2027-01-12)",
+    "at": "2027-01-12T04:00:00Z",
+    "type": "image",
+    "media": [
+      "media/2027-01-12-think-in-r.jpg"
+    ],
+    "caption": "captions/2027-01-12-think-in-r.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "equilibrium carousel (2027-01-13)",
+    "at": "2027-01-13T04:00:00Z",
+    "type": "carousel",
+    "media": [
+      "media/2027-01-13-equilibrium-1.jpg",
+      "media/2027-01-13-equilibrium-2.jpg",
+      "media/2027-01-13-equilibrium-3.jpg",
+      "media/2027-01-13-equilibrium-4.jpg",
+      "media/2027-01-13-equilibrium-5.jpg"
+    ],
+    "caption": "captions/2027-01-13-equilibrium.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "three wins image (2027-01-14)",
+    "at": "2027-01-14T04:00:00Z",
+    "type": "image",
+    "media": [
+      "media/2027-01-14-three-wins.jpg"
+    ],
+    "caption": "captions/2027-01-14-three-wins.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "killzones ist carousel (2027-01-15)",
+    "at": "2027-01-15T16:00:00Z",
+    "type": "carousel",
+    "media": [
+      "media/2027-01-15-killzones-ist-1.jpg",
+      "media/2027-01-15-killzones-ist-2.jpg",
+      "media/2027-01-15-killzones-ist-3.jpg",
+      "media/2027-01-15-killzones-ist-4.jpg",
+      "media/2027-01-15-killzones-ist-5.jpg"
+    ],
+    "caption": "captions/2027-01-15-killzones-ist.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "first pullback trap carousel (2027-01-18)",
+    "at": "2027-01-18T04:00:00Z",
+    "type": "carousel",
+    "media": [
+      "media/2027-01-18-first-pullback-trap-1.jpg",
+      "media/2027-01-18-first-pullback-trap-2.jpg",
+      "media/2027-01-18-first-pullback-trap-3.jpg",
+      "media/2027-01-18-first-pullback-trap-4.jpg",
+      "media/2027-01-18-first-pullback-trap-5.jpg"
+    ],
+    "caption": "captions/2027-01-18-first-pullback-trap.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "spread slippage image (2027-01-19)",
+    "at": "2027-01-19T04:00:00Z",
+    "type": "image",
+    "media": [
+      "media/2027-01-19-spread-slippage.jpg"
+    ],
+    "caption": "captions/2027-01-19-spread-slippage.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "sd recap carousel (2027-01-20)",
+    "at": "2027-01-20T04:00:00Z",
+    "type": "carousel",
+    "media": [
+      "media/2027-01-20-sd-recap-1.jpg",
+      "media/2027-01-20-sd-recap-2.jpg",
+      "media/2027-01-20-sd-recap-3.jpg",
+      "media/2027-01-20-sd-recap-4.jpg",
+      "media/2027-01-20-sd-recap-5.jpg"
+    ],
+    "caption": "captions/2027-01-20-sd-recap.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "journal the feeling image (2027-01-21)",
+    "at": "2027-01-21T04:00:00Z",
+    "type": "image",
+    "media": [
+      "media/2027-01-21-journal-the-feeling.jpg"
+    ],
+    "caption": "captions/2027-01-21-journal-the-feeling.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "trade less review more carousel (2027-01-22)",
+    "at": "2027-01-22T16:00:00Z",
+    "type": "carousel",
+    "media": [
+      "media/2027-01-22-trade-less-review-more-1.jpg",
+      "media/2027-01-22-trade-less-review-more-2.jpg",
+      "media/2027-01-22-trade-less-review-more-3.jpg",
+      "media/2027-01-22-trade-less-review-more-4.jpg",
+      "media/2027-01-22-trade-less-review-more-5.jpg"
+    ],
+    "caption": "captions/2027-01-22-trade-less-review-more.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "htf bias carousel (2027-01-25)",
+    "at": "2027-01-25T04:00:00Z",
+    "type": "carousel",
+    "media": [
+      "media/2027-01-25-htf-bias-1.jpg",
+      "media/2027-01-25-htf-bias-2.jpg",
+      "media/2027-01-25-htf-bias-3.jpg",
+      "media/2027-01-25-htf-bias-4.jpg",
+      "media/2027-01-25-htf-bias-5.jpg"
+    ],
+    "caption": "captions/2027-01-25-htf-bias.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "max daily loss image (2027-01-26)",
+    "at": "2027-01-26T04:00:00Z",
+    "type": "image",
+    "media": [
+      "media/2027-01-26-max-daily-loss.jpg"
+    ],
+    "caption": "captions/2027-01-26-max-daily-loss.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "sweep or breakout carousel (2027-01-27)",
+    "at": "2027-01-27T04:00:00Z",
+    "type": "carousel",
+    "media": [
+      "media/2027-01-27-sweep-or-breakout-1.jpg",
+      "media/2027-01-27-sweep-or-breakout-2.jpg",
+      "media/2027-01-27-sweep-or-breakout-3.jpg",
+      "media/2027-01-27-sweep-or-breakout-4.jpg",
+      "media/2027-01-27-sweep-or-breakout-5.jpg"
+    ],
+    "caption": "captions/2027-01-27-sweep-or-breakout.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "patience position image (2027-01-28)",
+    "at": "2027-01-28T04:00:00Z",
+    "type": "image",
+    "media": [
+      "media/2027-01-28-patience-position.jpg"
+    ],
+    "caption": "captions/2027-01-28-patience-position.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
+  },
+  {
+    "name": "january review carousel (2027-01-29)",
+    "at": "2027-01-29T16:00:00Z",
+    "type": "carousel",
+    "media": [
+      "media/2027-01-29-january-review-1.jpg",
+      "media/2027-01-29-january-review-2.jpg",
+      "media/2027-01-29-january-review-3.jpg",
+      "media/2027-01-29-january-review-4.jpg",
+      "media/2027-01-29-january-review-5.jpg",
+      "media/2027-01-29-january-review-6.jpg",
+      "media/2027-01-29-january-review-7.jpg"
+    ],
+    "caption": "captions/2027-01-29-january-review.txt",
+    "status": "queued",
+    "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot"
   }
 ]

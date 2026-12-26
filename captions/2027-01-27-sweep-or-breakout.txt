@@ -1,0 +1,11 @@
+It broke the high. Sweep or break?
+
+1. A sweep. Price wicks above the high, takes stops, then closes back below.
+2. A breakout. Price closes above the high and keeps going.
+3. The close decides. Wait for the candle to close before you read it.
+
+Close ka wait karo.
+
+Wick = sweep. Close = break. Save this and send it to a trader who needs it.
+
+#ict #smartmoney #xauusd #goldtrading #forextrading #discipline
