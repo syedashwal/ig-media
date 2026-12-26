@@ -2171,5 +2171,17 @@
     "caption": "captions/2027-01-18-pullback-trap-reel.txt",
     "status": "queued",
     "note": "January plan (Dec 26 review); Narrator 2 voice; unique original music baked in; Follow end card + spoken CTA, no logo; GitHub poster posts at the slot"
+  },
+  {
+    "name": "Spread & slippage reel (2027-01-19)",
+    "at": "2027-01-19T12:30:00Z",
+    "type": "reel",
+    "media": [
+      "media/2027-01-19-spread-slippage-reel.mp4"
+    ],
+    "cover": "media/2027-01-19-spread-slippage-reel-cover.jpg",
+    "caption": "captions/2027-01-19-spread-slippage-reel.txt",
+    "status": "queued",
+    "note": "January plan (Dec 26 review); Narrator 2 voice; unique original music baked in; Follow end card + spoken CTA, no logo; GitHub poster posts at the slot"
   }
 ]
