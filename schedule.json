@@ -2135,5 +2135,29 @@
     "caption": "captions/2027-01-13-equilibrium-50-reel.txt",
     "status": "queued",
     "note": "January plan (Dec 26 review); Narrator 2 voice; unique original music baked in; Follow end card + spoken CTA, no logo; GitHub poster posts at the slot"
+  },
+  {
+    "name": "Killzones in IST reel (2027-01-15)",
+    "at": "2027-01-15T12:30:00Z",
+    "type": "reel",
+    "media": [
+      "media/2027-01-15-gold-hours-ist-reel.mp4"
+    ],
+    "cover": "media/2027-01-15-gold-hours-ist-reel-cover.jpg",
+    "caption": "captions/2027-01-15-gold-hours-ist-reel.txt",
+    "status": "queued",
+    "note": "January plan (Dec 26 review); Narrator 2 voice; unique original music baked in; Follow end card + spoken CTA, no logo; GitHub poster posts at the slot"
+  },
+  {
+    "name": "Three wins reel (2027-01-14)",
+    "at": "2027-01-14T12:30:00Z",
+    "type": "reel",
+    "media": [
+      "media/2027-01-14-after-three-wins-reel.mp4"
+    ],
+    "cover": "media/2027-01-14-after-three-wins-reel-cover.jpg",
+    "caption": "captions/2027-01-14-after-three-wins-reel.txt",
+    "status": "queued",
+    "note": "January plan (Dec 26 review); Narrator 2 voice; unique original music baked in; Follow end card + spoken CTA, no logo; GitHub poster posts at the slot"
   }
 ]
