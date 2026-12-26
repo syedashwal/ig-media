@@ -81,8 +81,11 @@ def already_on_instagram(item):
     """True if a recent post already carries this caption's first line."""
     try:
         head = open(item["caption"], encoding="utf-8").read().strip().split("\n")[0][:40]
-        for m in call("GET", "/%s/media" % UID, fields="caption,timestamp", limit=12).get("data", []):
+        for m in call("GET", "/%s/media" % UID, fields="caption,timestamp,media_type", limit=12).get("data", []):
             ts = datetime.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+            want = {"reel": "VIDEO", "carousel": "CAROUSEL_ALBUM", "image": "IMAGE"}.get(item.get("type"))
+            if want and m.get("media_type") != want:
+                continue
             if head and (m.get("caption") or "").startswith(head) and datetime.datetime.now(datetime.timezone.utc) - ts < datetime.timedelta(hours=24):
                 item["permalink"] = m.get("permalink")
                 return True
