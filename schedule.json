@@ -1740,7 +1740,8 @@
     "yt_id": "363K0HU9x4g",
     "yt_url": "https://youtube.com/shorts/363K0HU9x4g",
     "yt_at": "2026-12-30T12:30:24Z",
-    "yt_thumb": "set"
+    "yt_thumb": "set",
+    "error": "{\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Avhw6kwLCMeIXnViT1NJqhg\"}}"
   },
   {
     "name": "see you 2027 image",
