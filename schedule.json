@@ -1722,7 +1722,8 @@
     ],
     "caption": "captions/2026-12-30-plan-2027.txt",
     "status": "queued",
-    "note": "Ashwal 2026-11-07: no approval needed through Dec 31; GitHub poster posts at the slot"
+    "note": "Ashwal 2026-11-07: no approval needed through Dec 31; GitHub poster posts at the slot",
+    "error": "{\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A8kpw1Gi5ZXB0LvAB5OUGyK\"}}"
   },
   {
     "name": "2027 plan reel",
