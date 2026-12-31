@@ -1770,7 +1770,8 @@
     "yt_id": "6hFZnvxKUx0",
     "yt_url": "https://youtube.com/shorts/6hFZnvxKUx0",
     "yt_at": "2026-12-31T12:30:29Z",
-    "yt_thumb": "set"
+    "yt_thumb": "set",
+    "error": "{\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Al_I46GK5_h8vBJPT5ZMU39\"}}"
   },
   {
     "name": "new year 3 rules carousel (2027-01-01)",
