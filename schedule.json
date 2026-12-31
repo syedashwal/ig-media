@@ -1764,14 +1764,14 @@
     ],
     "cover": "media/2026-12-31-see-you-in-2027-reel-cover.jpg",
     "caption": "captions/2026-12-31-see-you-in-2027-reel.txt",
-    "status": "queued",
+    "status": "missed",
     "note": "Ashwal: no approvals needed (2026-11-07); Narrator 2 voice; original music bed baked in, unique per reel (2026-11-08); GitHub poster posts at the slot",
     "yt": "posted",
     "yt_id": "6hFZnvxKUx0",
     "yt_url": "https://youtube.com/shorts/6hFZnvxKUx0",
     "yt_at": "2026-12-31T12:30:29Z",
     "yt_thumb": "set",
-    "error": "{\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AyPeaplZHv1NV8lxaV6MUvr\"}}"
+    "error": "more than 3 hours late"
   },
   {
     "name": "new year 3 rules carousel (2027-01-01)",
