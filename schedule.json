@@ -1785,9 +1785,9 @@
       "media/2027-01-01-new-year-3-rules-5.jpg"
     ],
     "caption": "captions/2027-01-01-new-year-3-rules.txt",
-    "status": "queued",
+    "status": "missed",
     "note": "January plan from the Dec 26 Saturday review; Claude makes and schedules (Ashwal, 2026-11-07); GitHub poster posts at the slot",
-    "error": "{\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AXD9DgoLYKHvyH5MQo0lX-M\"}}"
+    "error": "more than 3 hours late"
   },
   {
     "name": "bos vs choch carousel (2027-01-04)",
