@@ -2070,14 +2070,14 @@
     ],
     "cover": "media/2027-01-01-three-rules-2027-reel-cover.jpg",
     "caption": "captions/2027-01-01-three-rules-2027-reel.txt",
-    "status": "queued",
+    "status": "missed",
     "note": "January plan (Dec 26 review); Narrator 2 voice; unique original music baked in; Follow end card + spoken CTA, no logo; GitHub poster posts at the slot",
     "yt": "posted",
     "yt_id": "B9hpHoI-oWs",
     "yt_url": "https://youtube.com/shorts/B9hpHoI-oWs",
     "yt_at": "2027-01-01T12:30:12Z",
     "yt_thumb": "set",
-    "error": "{\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AIZBdglzIU0ioiYGAK5T116\"}}"
+    "error": "more than 3 hours late"
   },
   {
     "name": "BOS vs CHoCH reel (2027-01-04)",
